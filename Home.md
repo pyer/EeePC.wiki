@@ -3,11 +3,17 @@ Welcome to the EeePC wiki!
 # Specifications
 
 CPU : Intel(R) Atom(TM) CPU Z520 @ 1.33GHz
+
 RAM :  2 Gb
+
 HD : 240 Gb
+
 Screen : 1366x768 HD, 12.1"
+
 Keyboard : French AZERTY (loadkeys fr)
+
 OS : Linux EeePC 5.10.197-antix.1-486-smp #2 SMP Wed Sep 27 08:12:27 EDT 2023 i686 GNU/Linux
+
 
 # Installation
 
