@@ -1,4 +1,5 @@
-Welcome to the EeePC wiki!
+ASUS EeePC 1201HA 
+
 
 # Specifications
 
